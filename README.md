@@ -1,3 +1,6 @@
+
+NOTE: Run "face_motion.py"
+
 # Face Detection + Motion Detection
 
 A real-time computer vision application using **OpenCV** and **YOLO** for face detection and basic face-motion tracking.
