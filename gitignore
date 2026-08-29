@@ -1,0 +1,101 @@
+# ==============================
+# Python
+# ==============================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==============================
+# Virtual Environment
+# ==============================
+
+venv/
+.venv/
+env/
+ENV/
+
+# ==============================
+# Environment / Secrets
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Jupyter / IPython
+# ==============================
+
+.ipynb_checkpoints/
+
+# ==============================
+# IDE / Editor
+# ==============================
+
+.vscode/
+.idea/
+*.code-workspace
+
+# ==============================
+# OS Files
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Python Packaging
+# ==============================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==============================
+# Logs
+# ==============================
+
+*.log
+logs/
+
+# ==============================
+# Project Data
+# ==============================
+
+data/
+datasets/
+runs/
+outputs/
+results/
+
+# ==============================
+# YOLO / Ultralytics Generated
+# ==============================
+
+runs/
+wandb/
+*.cache
+
+# ==============================
+# Model Files
+# ==============================
+
+# Uncomment these if model weights should NOT be committed:
+# *.pt
+# *.onnx
+# *.pth
+# *.weights
+
+# ==============================
+# Temporary Files
+# ==============================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
